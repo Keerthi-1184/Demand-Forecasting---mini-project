@@ -1,0 +1,7 @@
+streamlit==1.38.0  # For the web UI (update to latest if needed)
+pandas==2.2.2      # Data handling
+numpy==2.1.1       # Numerical computations
+matplotlib==3.9.2  # Basic visualizations
+plotly==5.24.0     # Interactive charts
+statsmodels==0.14.4 # Advanced forecasting (e.g., ARIMA)
+pytest==8.3.3      # For running tests (optional)
